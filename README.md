@@ -1,2 +1,2 @@
-# StudentManagementSystem
-Python Tkinter based mini student management application.
+# Course Management System
+Python Tkinter based mini Course management application.
